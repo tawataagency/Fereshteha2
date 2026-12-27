@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F7F1EE"/>
+  <ellipse cx="200" cy="336" rx="112" ry="15" fill="#E0DBD2"/>
+  <!-- Top handles -->
+  <path d="M164 114C164 78 236 78 236 114" stroke="#B68B61" stroke-width="11" stroke-linecap="round"/>
+  <!-- Main backpack body -->
+  <rect x="108" y="112" width="184" height="214" rx="44" fill="#CFC4B4"/>
+  <rect x="116" y="120" width="168" height="198" rx="38" fill="#DDD3C5"/>
+  <!-- Flap & zipper seam -->
+  <path d="M126 168C164 156 236 156 274 168" stroke="#9F8D77" stroke-width="4" stroke-linecap="round"/>
+  <rect x="184" y="156" width="32" height="12" rx="6" fill="#B68B61"/>
+  <!-- Front insulated pocket -->
+  <rect x="136" y="196" width="128" height="98" rx="22" fill="#B55D6F"/>
+  <rect x="148" y="210" width="104" height="72" rx="16" fill="#C77283"/>
+  <line x1="156" y1="228" x2="244" y2="228" stroke="#994959" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="236" cy="228" r="5" fill="#EDE9E1"/>
+  <!-- Side pockets -->
+  <rect x="92" y="212" width="22" height="82" rx="11" fill="#C4B6A3"/>
+  <rect x="286" y="212" width="22" height="82" rx="11" fill="#C4B6A3"/>
+  <!-- Minimalist leather logo tag -->
+  <rect x="176" y="250" width="48" height="18" rx="6" fill="#F5ECE9"/>
+  <rect x="186" y="257" width="28" height="4" rx="2" fill="#B55D6F"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F7F1EE"/>
+  <ellipse cx="200" cy="332" rx="126" ry="15" fill="#DFDAD1"/>
+  <!-- Wooden tray base -->
+  <rect x="82" y="294" width="236" height="24" rx="10" fill="#D5B488"/>
+  <rect x="92" y="314" width="216" height="8" rx="4" fill="#BA9364"/>
+  <!-- Tall pump lotion bottle -->
+  <rect x="116" y="138" width="66" height="158" rx="18" fill="#FFFFFF" stroke="#DEDAD2" stroke-width="2"/>
+  <rect x="130" y="190" width="38" height="58" rx="8" fill="#E8F0F3"/>
+  <rect x="138" y="206" width="22" height="4" rx="2" fill="#487080"/>
+  <rect x="138" y="216" width="16" height="3" rx="1.5" fill="#7C9FAA"/>
+  <rect x="139" y="114" width="20" height="24" rx="5" fill="#D8C9B7"/>
+  <path d="M149 114V100H174" stroke="#B7A491" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Soft baby blue shampoo bottle -->
+  <rect x="198" y="172" width="56" height="124" rx="16" fill="#487080"/>
+  <rect x="208" y="206" width="36" height="46" rx="7" fill="#FAF8F4" opacity="0.92"/>
+  <rect x="215" y="220" width="22" height="4" rx="2" fill="#487080"/>
+  <rect x="215" y="230" width="14" height="3" rx="1.5" fill="#7C9FAA"/>
+  <rect x="214" y="152" width="24" height="22" rx="6" fill="#EAE5DD"/>
+  <!-- Folded organic towel + natural wooden brush -->
+  <rect x="266" y="236" width="38" height="60" rx="10" fill="#F1E1E4" stroke="#DEC5CA" stroke-width="2"/>
+  <line x1="266" y1="256" x2="304" y2="256" stroke="#D8BBC1" stroke-width="2"/>
+  <line x1="266" y1="276" x2="304" y2="276" stroke="#D8BBC1" stroke-width="2"/>
+  <!-- Floating bubbles -->
+  <circle cx="118" cy="108" r="9" fill="#DCE9EE" opacity="0.85"/>
+  <circle cx="268" cy="136" r="13" fill="#F3DCE1" opacity="0.75"/>
+  <circle cx="290" cy="116" r="6" fill="#FFFFFF" stroke="#CADCE2" stroke-width="2"/>
+</svg>

@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F7F1EE"/>
+  <ellipse cx="200" cy="342" rx="128" ry="14" fill="#E0DBD2"/>
+  <!-- Rocking wooden rails -->
+  <path d="M88 310C148 344 252 344 312 310" stroke="#C69D70" stroke-width="14" stroke-linecap="round"/>
+  <!-- Support legs -->
+  <path d="M142 238L128 324" stroke="#D5B488" stroke-width="12" stroke-linecap="round"/>
+  <path d="M254 238L272 324" stroke="#D5B488" stroke-width="12" stroke-linecap="round"/>
+  <path d="M138 282H262" stroke="#C69D70" stroke-width="8" stroke-linecap="round"/>
+  <!-- Cushioned backrest -->
+  <path d="M114 218L130 98C134 74 156 58 182 58H218C244 58 264 74 268 98L284 218H114Z" fill="#E7E2D9" stroke="#D6CFC2" stroke-width="2"/>
+  <!-- Tufted lines -->
+  <circle cx="174" cy="116" r="4" fill="#C9C0B0"/>
+  <circle cx="226" cy="116" r="4" fill="#C9C0B0"/>
+  <circle cx="170" cy="162" r="4" fill="#C9C0B0"/>
+  <circle cx="230" cy="162" r="4" fill="#C9C0B0"/>
+  <!-- Cozy dusty-rose throw pillow -->
+  <rect x="148" y="148" width="104" height="58" rx="18" fill="#B55D6F" transform="rotate(-4 200 177)"/>
+  <!-- Thick upholstered seat -->
+  <rect x="108" y="202" width="184" height="46" rx="20" fill="#FAF8F4" stroke="#DCD5C9" stroke-width="2"/>
+  <!-- Wooden armrests -->
+  <path d="M112 186H150" stroke="#C69D70" stroke-width="12" stroke-linecap="round"/>
+  <path d="M250 186H288" stroke="#C69D70" stroke-width="12" stroke-linecap="round"/>
+  <path d="M126 186V232" stroke="#C69D70" stroke-width="10" stroke-linecap="round"/>
+  <path d="M274 186V232" stroke="#C69D70" stroke-width="10" stroke-linecap="round"/>
+</svg>

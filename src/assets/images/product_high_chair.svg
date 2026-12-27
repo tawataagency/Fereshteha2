@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F7F1EE"/>
+  <ellipse cx="200" cy="348" rx="108" ry="14" fill="#E0DBD2"/>
+  <!-- Rear wooden legs -->
+  <path d="M148 190L116 340" stroke="#C19A6B" stroke-width="14" stroke-linecap="round"/>
+  <path d="M252 190L284 340" stroke="#C19A6B" stroke-width="14" stroke-linecap="round"/>
+  <!-- Footrest -->
+  <rect x="132" y="256" width="136" height="14" rx="7" fill="#D5B488"/>
+  <rect x="140" y="270" width="120" height="5" rx="2.5" fill="#B58B5B" opacity="0.5"/>
+  <!-- Cross braces -->
+  <path d="M126 300L274 300" stroke="#C19A6B" stroke-width="8" stroke-linecap="round"/>
+  <!-- Front wooden legs -->
+  <path d="M156 196L134 344" stroke="#D5B488" stroke-width="15" stroke-linecap="round"/>
+  <path d="M244 196L266 344" stroke="#D5B488" stroke-width="15" stroke-linecap="round"/>
+  <!-- Backrest shell -->
+  <path d="M138 186V94C138 78 152 66 168 66H232C248 66 262 78 262 94V186H138Z" fill="#B55D6F"/>
+  <path d="M150 180V98C150 86 160 76 172 76H228C240 76 250 86 250 98V180H150Z" fill="#C77283"/>
+  <!-- Soft safety harness straps -->
+  <path d="M174 106L188 182" stroke="#EDE9E1" stroke-width="6" stroke-linecap="round"/>
+  <path d="M226 106L212 182" stroke="#EDE9E1" stroke-width="6" stroke-linecap="round"/>
+  <circle cx="200" cy="170" r="8" fill="#E5DFD5" stroke="#B7C4BF" stroke-width="2"/>
+  <!-- Seat cushion -->
+  <rect x="132" y="176" width="136" height="32" rx="14" fill="#FAF8F4" stroke="#DCD6CA" stroke-width="2"/>
+  <!-- Wooden armrest & feeding tray -->
+  <path d="M126 154H274" stroke="#B58B5B" stroke-width="10" stroke-linecap="round"/>
+  <rect x="108" y="142" width="184" height="22" rx="11" fill="#FFFFFF" stroke="#DDD8CF" stroke-width="2"/>
+  <rect x="118" y="148" width="120" height="8" rx="4" fill="#F0EDE7"/>
+  <circle cx="256" cy="152" r="6" fill="#E7E3DC"/>
+</svg>

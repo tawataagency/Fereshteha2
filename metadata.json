@@ -1,0 +1,8 @@
+{
+  "name": "سیسمونی فرشته‌ها ۲",
+  "description": "فروشگاه اینترنتی سیسمونی فرشته‌ها ۲ (Fereshteha2) — عرضه لوازم سیسمونی ایرانی و خارجی، تغذیه، بهداشت، خواب کودک و تولید مستقیم سرویس چوب نوزاد و نوجوان",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
